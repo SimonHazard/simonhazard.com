@@ -30,4 +30,6 @@ yarn-error.log*
 /CLAUDE.md
 /design/
 /assets/
+/.agents/
+/.codex/
 .claude/

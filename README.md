@@ -13,7 +13,7 @@ full-stack software engineer: projects, articles and resume.
 
 ## Getting started
 
-Requires Node.js 22.22 or later (`.node-version` pins the version) and Bun.
+Requires Node.js 22.23.4 or later (`.node-version` pins the version) and Bun.
 
 ```sh
 bun install
@@ -28,6 +28,7 @@ bun run dev
 | `bun run check` | Type-check Astro and TypeScript files |
 | `bun run lint` | Lint and check formatting |
 | `bun run fmt` | Format the code |
+| `bun run verify` | Run lint, type-check, and production build |
 
 ## Content
 
