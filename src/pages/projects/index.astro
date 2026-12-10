@@ -7,7 +7,12 @@ import { illustrations } from "@/data/illustrations";
 import { t } from "@/i18n/utils";
 import Base from "@/layouts/Base.astro";
 
-const projects = await getCollection("projects");
+const projects = (await getCollection("projects")).sort((a, b) => {
+  const aDecommissioned = a.data.status === "decommissioned" ? 1 : 0;
+  const bDecommissioned = b.data.status === "decommissioned" ? 1 : 0;
+  if (aDecommissioned !== bDecommissioned) return aDecommissioned - bDecommissioned;
+  return a.id.localeCompare(b.id);
+});
 ---
 
 <Base title={t("projects.title")} description={t("projects.description")}>

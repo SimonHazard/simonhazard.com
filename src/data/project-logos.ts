@@ -1,6 +1,6 @@
 import type { ImageMetadata } from "astro";
 import charonLogo from "@/assets/logos/charon.svg";
-import memeoverLogo from "@/assets/logos/memeover.png";
+import memeoverLogo from "@/assets/logos/memeover.svg";
 
 /**
  * Official app icons, keyed by the id of the project file in src/content/projects.
