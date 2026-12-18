@@ -1,7 +1,6 @@
 ---
 title: "Mimikit"
-description: "Mimikit is a party game that lets you dub your favorite videos and laugh with friends!"
-disclaimer: "Decommissioned: I no longer wanted to maintain the site. Fun, and a great learning experience."
+description: "Players dubbed videos in their browsers, then voted for their favorite clips."
 status: "decommissioned"
 highlights:
   - "Private lobbies, in-browser dubbing, votes and scores"
@@ -14,4 +13,4 @@ liveUrl: "https://mimikit.simonhazard.com/"
 featured: false
 ---
 
-Mimikit is a party game that lets you dub your favorite videos and laugh with friends!
+Players dubbed videos in their browsers, then voted for their favorite clips.

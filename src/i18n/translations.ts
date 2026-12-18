@@ -30,8 +30,8 @@ export const translations = {
 
   // Home
   "home.description":
-    "Simon Hazard, full-stack software engineer specializing in the TypeScript ecosystem. Projects, articles and resume.",
-  "home.exploreWork": "Explore my work",
+    "Simon Hazard’s projects, technical articles and resume. Simon is a full-stack software engineer working mainly in TypeScript.",
+  "home.exploreWork": "See my work",
   "home.selectedWork": "Selected work",
   "home.allProjects": "All projects",
   "home.articles": "Articles",
@@ -40,9 +40,9 @@ export const translations = {
   // Projects
   "projects.title": "Projects",
   "projects.description": "Projects by Simon Hazard: desktop apps, web apps and multiplayer games.",
-  "projects.visit": "Visit project",
+  "projects.visit": "Website",
   "projects.download": "Download",
-  "projects.source": "Source",
+  "projects.source": "Source code",
   "projects.technologies": "technologies",
   "projects.decommissioned": "Decommissioned",
 
@@ -57,27 +57,25 @@ export const translations = {
   "articles.countOne": "1 article",
   "articles.countOther": "{count} articles",
   "articles.back": "All articles",
-  "articles.aiAssisted": "AI-Assisted Writing",
-  "articles.aiAssistedDescription": "Content written by hand, reformulated with AI assistance.",
+  "articles.aiAssisted": "AI-assisted",
+  "articles.aiAssistedDescription": "I wrote this article and used AI to help with the wording.",
 
   // Devblog
   "devblog.title": "Devblog",
-  "devblog.description": "Development journal of Simon Hazard’s personal projects.",
-  "devblog.subtitle": "Development journal of my ongoing personal projects.",
-  "devblog.empty": "No devblog articles yet.",
+  "devblog.description": "Simon Hazard’s notes on building his projects.",
+  "devblog.subtitle": "Notes on what I’m building.",
+  "devblog.empty": "No posts yet.",
   "devblog.readArticles": "Read articles",
 
   // About
   "about.title": "About",
   "about.description":
-    "About Simon Hazard, full-stack software engineer specializing in the TypeScript ecosystem.",
-  "about.contact": "Contact",
+    "Simon Hazard is a full-stack software engineer who works mainly in TypeScript.",
   "about.p1":
-    "I'm a web developer passionate about modern technologies and building tools that matter.",
+    "I’m Simon, a full-stack software engineer. I work mostly in TypeScript, and I especially enjoy building interfaces.",
   "about.p2":
-    "Specializing in the TypeScript ecosystem, open to working with any modern framework or library. Passionate about front-end development, I stay curious about new technologies and best practices, always striving for clean and high-quality code.",
-  "about.p3":
-    "This site is my space to document my projects, write technical articles, and share my passion for video games and board games.",
+    "I built a browser version of Undercover to play with friends. My desktop app MemeOver lets friends send memes straight to each other’s screens through Discord.",
+  "about.p3": "I’m into video games and board games.",
 
   // Theme
   "theme.label": "Theme",

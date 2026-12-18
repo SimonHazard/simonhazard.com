@@ -1,6 +1,6 @@
 ---
 title: "Charon"
-description: "A desktop app to capture ideas, organize them as local Markdown notes, and copy context for AI agents."
+description: "A desktop app for local Markdown notes. Organize notes with tags and copy them into a prompt for an AI agent."
 status: "decommissioned"
 stack: ["React", "Tauri", "Rust", "Astro", "Bun", "TypeScript"]
 githubUrl: "https://github.com/SimonHazard/Charon"

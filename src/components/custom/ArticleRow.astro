@@ -1,5 +1,5 @@
 ---
-import { ArrowRight, FileText } from "@lucide/astro";
+import { ArrowRight } from "@lucide/astro";
 import type { CollectionEntry } from "astro:content";
 import { t } from "@/i18n/utils";
 import { formatDate } from "@/lib/utils";
@@ -20,14 +20,6 @@ const langLabel = lang === "fr" ? t("lang.fr") : t("lang.en");
 ---
 
 <article class:list={["article-row", `article-row--${variant}`]}>
-  {
-    variant === "compact" && (
-      <span class="row-icon" aria-hidden="true">
-        <FileText size={22} stroke-width={1.5} />
-      </span>
-    )
-  }
-
   <div class="row-meta">
     <time datetime={date.toISOString()}>{formatDate(date, "en")}</time>
     {
@@ -124,18 +116,20 @@ const langLabel = lang === "fr" ? t("lang.fr") : t("lang.en");
     }
   }
 
-  /* Compact: icon, title, date. */
   .article-row--compact {
-    grid-template-columns: auto 1fr auto;
-    grid-template-areas: "icon main arrow" "icon meta arrow";
+    grid-template-columns: 1fr auto;
+    grid-template-areas: "main arrow" "meta arrow";
     gap: 0.35rem 1rem;
     padding-block: 1.25rem;
   }
 
-  .article-row--compact .row-icon {
-    grid-area: icon;
-    padding-top: 0.2rem;
-    color: var(--ink-muted);
+  @media (min-width: 40rem) {
+    .article-row--compact {
+      grid-template-columns: 8rem 1fr auto;
+      grid-template-areas: "meta main arrow";
+      align-items: center;
+      min-height: 5rem;
+    }
   }
 
   .article-row--compact .row-main {

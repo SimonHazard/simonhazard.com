@@ -1,6 +1,6 @@
 ---
 title: "MemeOver"
-description: "An overlay application that lets friends send memes to each other in real time from a Discord text channel."
+description: "Send a meme in a Discord channel and it appears on your friends’ screens as an overlay."
 stack: ["Tauri", "Rust", "ElysiaJS", "Bun", "Astro", "TypeScript"]
 githubUrl: "https://github.com/SimonHazard/MemeOver"
 liveUrl: "https://memeover.app/"
@@ -8,4 +8,4 @@ releasesUrl: "https://github.com/SimonHazard/MemeOver/releases"
 featured: true
 ---
 
-An overlay application that lets friends send memes to each other in real time from a Discord text channel.
+Send a meme in a Discord channel and it appears on your friends’ screens as an overlay.

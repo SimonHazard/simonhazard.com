@@ -44,7 +44,7 @@ const projects = (await getCollection("projects")).sort((a, b) => {
 
   .projects-grid {
     display: grid;
-    gap: 1.25rem;
+    gap: 2.5rem clamp(2rem, 5vw, 5rem);
     margin-top: clamp(2rem, 4vw, 3rem);
   }
 

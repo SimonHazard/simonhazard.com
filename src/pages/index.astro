@@ -38,40 +38,41 @@ const latestArticles = sortByDate(allArticles).slice(0, 3);
     </div>
   </section>
 
-  <section id="selected-work" class="home-section shell" aria-labelledby="work-title">
-    <SectionHeading
-      id="work-title"
-      title={t("home.selectedWork")}
-      count={featuredProjects.length}
-      link={{ href: "/projects", label: t("home.allProjects") }}
-    />
-    <ul class="featured-grid" role="list">
-      {
-        featuredProjects.map((project) => (
-          <li>
-            <ProjectCard id={project.id} project={project.data} variant="featured" />
-          </li>
-        ))
-      }
-    </ul>
-  </section>
+  <div class="home-sections shell">
+    <section id="selected-work" aria-labelledby="work-title">
+      <SectionHeading
+        id="work-title"
+        title={t("home.selectedWork")}
+        link={{ href: "/projects", label: t("home.allProjects") }}
+      />
+      <ul class="featured-list" role="list">
+        {
+          featuredProjects.map((project) => (
+            <li>
+              <ProjectCard id={project.id} project={project.data} variant="featured" />
+            </li>
+          ))
+        }
+      </ul>
+    </section>
 
-  <section class="home-section shell" aria-labelledby="articles-title">
-    <SectionHeading
-      id="articles-title"
-      title={t("home.articles")}
-      link={{ href: "/articles", label: t("home.allArticles") }}
-    />
-    <ul class="latest-grid" role="list">
-      {
-        latestArticles.map((article) => (
-          <li>
-            <ArticleRow href={`/articles/${article.id}`} article={article.data} variant="compact" />
-          </li>
-        ))
-      }
-    </ul>
-  </section>
+    <section aria-labelledby="articles-title">
+      <SectionHeading
+        id="articles-title"
+        title={t("home.articles")}
+        link={{ href: "/articles", label: t("home.allArticles") }}
+      />
+      <ul class="latest-grid" role="list">
+        {
+          latestArticles.map((article) => (
+            <li>
+              <ArticleRow href={`/articles/${article.id}`} article={article.data} variant="compact" />
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+  </div>
 </Base>
 
 <style>
@@ -125,14 +126,18 @@ const latestArticles = sortByDate(allArticles).slice(0, 3);
     margin-top: 2rem;
   }
 
-  .home-section {
-    margin-top: clamp(3.5rem, 7vw, 5.5rem);
+  .home-sections {
+    display: grid;
+    gap: clamp(2.5rem, 5vw, 5rem);
+    margin-top: clamp(2.5rem, 5vw, 4rem);
+  }
+
+  #selected-work {
     scroll-margin-top: 1.5rem;
   }
 
-  .featured-grid {
+  .featured-list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
     gap: 1.25rem;
   }
 
@@ -142,6 +147,12 @@ const latestArticles = sortByDate(allArticles).slice(0, 3);
 
   .latest-grid > li {
     border-bottom: 1px solid var(--rule);
+  }
+
+  @media (width < 30rem) {
+    .hero-actions {
+      display: grid;
+    }
   }
 
   @media (min-width: 64rem) {
@@ -165,15 +176,8 @@ const latestArticles = sortByDate(allArticles).slice(0, 3);
       padding-block: 0;
     }
 
-    .latest-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0 2.5rem;
-      border-top: 0;
-    }
-
-    .latest-grid > li {
-      border-top: 1px solid var(--rule);
+    .home-sections {
+      grid-template-columns: 2fr 3fr;
     }
   }
 </style>
