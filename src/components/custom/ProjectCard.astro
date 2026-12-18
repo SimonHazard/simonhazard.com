@@ -11,7 +11,7 @@ interface Props {
   /** Id of the project file in src/content/projects. */
   id: string;
   project: CollectionEntry<"projects">["data"];
-  /** `featured` for the home page grid, `full` for the projects page. */
+  /** `featured` for the home page, `full` for the projects page. */
   variant: "featured" | "full";
   headingLevel?: "h2" | "h3";
 }
@@ -65,11 +65,7 @@ const shownStack = variant === "featured" ? stack.slice(0, 3) : stack;
 
     <ul class="project-stack" role="list" aria-label={`${title} ${t("projects.technologies")}`}>
       {
-        shownStack.map((tech) => (
-          <li>
-            <Tag>{tech}</Tag>
-          </li>
-        ))
+        shownStack.map((tech) => <li>{tech}</li>)
       }
     </ul>
 
@@ -116,8 +112,6 @@ const shownStack = variant === "featured" ? stack.slice(0, 3) : stack;
     display: grid;
     align-items: start;
     gap: 1.25rem;
-    height: 100%;
-    border-radius: 3px;
   }
 
   .project-body {
@@ -146,7 +140,9 @@ const shownStack = variant === "featured" ? stack.slice(0, 3) : stack;
   .project-stack {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
+    gap: 0.25rem 0.85rem;
+    font-size: 0.875rem;
+    color: var(--ink-muted);
   }
 
   /* Official app icon, or a default icon on a tile of the same size. */
@@ -174,16 +170,11 @@ const shownStack = variant === "featured" ? stack.slice(0, 3) : stack;
   .project--featured {
     --ink: var(--panel-ink);
     --ink-muted: color-mix(in oklab, var(--color-ivory) 72%, transparent);
-    --rule: color-mix(in oklab, var(--color-ivory) 28%, transparent);
 
-    grid-template-rows: auto 1fr;
+    border-radius: 3px;
     padding: 1.5rem;
     background-color: var(--panel);
     color: var(--ink);
-  }
-
-  .project--featured .project-stack {
-    margin-top: 0.25rem;
   }
 
   .project-link::after {
@@ -221,12 +212,9 @@ const shownStack = variant === "featured" ? stack.slice(0, 3) : stack;
     }
   }
 
-  /* Full: icon beside the details, on a raised ivory surface. */
   .project--full {
-    grid-template-columns: auto 1fr;
-    padding: 1.25rem;
-    border: 1px solid var(--rule);
-    background-color: color-mix(in oklab, var(--surface-raised) 45%, transparent);
+    border-top: 1px solid var(--rule);
+    padding-top: 1.5rem;
   }
 
   .project-disclaimer {
@@ -273,7 +261,7 @@ const shownStack = variant === "featured" ? stack.slice(0, 3) : stack;
   @media (min-width: 40rem) {
     .project--full {
       gap: 1.5rem;
-      padding: 1.5rem;
+      grid-template-columns: auto 1fr;
     }
 
     .project--full .project-mark {
